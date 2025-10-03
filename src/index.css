@@ -54,6 +54,20 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
+select {
+  width: 100px;
+}
+
+th {
+  width: 140px;
+  height: 50px;
+}
+
+td {
+  width: 140px;
+  height: 50px;
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     color: #213547;
